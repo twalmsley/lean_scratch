@@ -4,6 +4,7 @@ import Scratch.AccountBalance
 import Scratch.ApplyDiscount
 import Scratch.Basic
 import Scratch.Capital
+import Scratch.Density
 import Scratch.Dependencies
 import Scratch.Expr
 import Scratch.FittingObjects
