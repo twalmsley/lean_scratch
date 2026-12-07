@@ -14,5 +14,6 @@ import Scratch.LRUCache
 import Scratch.RateLimiter
 import Scratch.ReserveStock
 import Scratch.RingBuffer
+import Scratch.SafeOperationLimits
 import Scratch.ShoppingBasket
 import Scratch.SpaceTimeExtents
