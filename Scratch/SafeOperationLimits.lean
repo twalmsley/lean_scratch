@@ -31,11 +31,17 @@ structure OrientationVector where
   pitch : Float
   yaw : Float
 
+ structure AircraftDimensions where
+  length : Float
+  wingspan : Float
+  height : Float
+
 /-- Aircraft state: location, velocity, and orientation. -/
 structure Aircraft where
   location : PositionVector
   velocity : VelocityVector
   orientation : OrientationVector
+  dimensions : AircraftDimensions
 
 /-- True when `aircraft.location` lies in the closed box `[minLoc, maxLoc]`. -/
 def withinEnvelope (aircraft : Aircraft) (envelope : PositionVector × PositionVector) : Bool :=
